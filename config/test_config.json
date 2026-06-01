@@ -1,0 +1,40 @@
+{
+  "column_map": {
+    "GL Account": "account_code",
+    "Cost Center": "cost_centre",
+    "Vendor": "supplier_name",
+    "Posted By": "prepared_by",
+    "Account Type": "account_type",
+    "Acct Type": "account_type",
+    "Normal Balance": "normal_balance",
+    "Balance Type": "normal_balance"
+  },
+  "custom_combos": [
+    [
+      "prepared_by",
+      "account_code"
+    ],
+    [
+      "je_type",
+      "account_code",
+      "cost_centre"
+    ]
+  ],
+  "extra_raw_cols": [
+    "account_code",
+    "je_type"
+  ],
+  "approval_limits": [
+    2500,
+    10000,
+    50000,
+    100000
+  ],
+  "contamination": 0.03,
+  "large_amount": 100000,
+  "account_mapping_path": "config/chart_of_accounts_sample.csv",
+  "amount_sign_convention": "debit_positive",
+  "balance_tolerance": 0.01,
+  "journal_pair_dictionary_path": "config/journal_pair_categories_sample.csv",
+  "rare_pair_threshold": 0.98
+}

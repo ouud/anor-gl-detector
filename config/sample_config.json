@@ -1,0 +1,79 @@
+{
+  "column_map": {
+    "GL Account": "account_code",
+    "Account": "account_code",
+    "Natural Account": "account_code",
+    "Cost Center": "cost_centre",
+    "Cost Centre": "cost_centre",
+    "Department": "cost_centre",
+    "Vendor": "supplier_name",
+    "Vendor Name": "supplier_name",
+    "Payee": "supplier_name",
+    "Vendor ID": "supplier_id",
+    "Invoice #": "invoice_number",
+    "Invoice No": "invoice_number",
+    "Inv Num": "invoice_number",
+    "Transaction Date": "posting_date",
+    "GL Date": "posting_date",
+    "Posted By": "prepared_by",
+    "Created By": "prepared_by",
+    "Entered By": "prepared_by",
+    "Approved By": "approved_by",
+    "Journal": "journal_id",
+    "JE Number": "journal_id",
+    "Line": "journal_line_id",
+    "Line Num": "journal_line_id",
+    "Debit/Credit": "debit_credit",
+    "DC": "debit_credit",
+    "Type": "je_type",
+    "Category": "je_type",
+    "Source": "source_system",
+    "Journal Source": "source_system",
+    "Project": "task_code",
+    "Task": "task_code",
+    "Net Amount": "amount",
+    "Amount AUD": "amount",
+    "Txn Amount": "amount",
+    "Account Type": "account_type",
+    "Acct Type": "account_type",
+    "Normal Balance": "normal_balance",
+    "Balance Type": "normal_balance"
+  },
+  "custom_combos": [
+    [
+      "prepared_by",
+      "account_code"
+    ],
+    [
+      "je_type",
+      "account_code",
+      "cost_centre"
+    ],
+    [
+      "supplier_id",
+      "account_code",
+      "cost_centre",
+      "je_type"
+    ]
+  ],
+  "extra_raw_cols": [
+    "account_code",
+    "cost_centre",
+    "je_type"
+  ],
+  "approval_limits": [
+    2500,
+    5000,
+    10000,
+    25000,
+    50000,
+    100000
+  ],
+  "contamination": 0.03,
+  "large_amount": 100000,
+  "account_mapping_path": "config/chart_of_accounts_sample.csv",
+  "amount_sign_convention": "debit_positive",
+  "balance_tolerance": 0.01,
+  "journal_pair_dictionary_path": "config/journal_pair_categories_sample.csv",
+  "rare_pair_threshold": 0.98
+}

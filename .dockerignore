@@ -1,0 +1,56 @@
+# ── Python artefacts ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Dev / IDE ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# ── Git ───────────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.*
+secrets/
+
+# ── CLIENT DATA — NEVER bake into image ──────────────────────────────────────
+# Client data is mounted as a volume at runtime, never copied into the image.
+# See docker-compose.yml:  volumes: - ./data:/app/data
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xlsm
+data/raw/*.xls
+data/processed/
+data/raw/po_register*
+data/raw/grn_log*
+data/raw/approved_vendors*
+data/raw/budget_tracker*
+
+# ── CLIENT CONFIG — keep samples only ────────────────────────────────────────
+config/client_*.json
+config/coa_client_*.csv
+config/chart_of_accounts_client_*.csv
+config/journal_pair_client_*.csv
+
+# ── OUTPUTS — generated at runtime, not needed in image ──────────────────────
+outputs/*.xlsx
+outputs/*.csv
+outputs/*.json
+outputs/*.pdf
+
+# ── MODEL ARTEFACTS ───────────────────────────────────────────────────────────
+/models/
+*.pkl
+*.joblib

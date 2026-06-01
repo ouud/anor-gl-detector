@@ -1,0 +1,18 @@
+account_code,account_name,account_type,normal_balance
+1000,Cash at Bank,asset,debit
+1100,Accounts Receivable,asset,debit
+1800,Fixed Assets,asset,debit
+2000,Accounts Payable,liability,credit
+2100,Accrued Expenses,liability,credit
+2200,Payroll Clearing,clearing,credit
+2300,Tax Payable,liability,credit
+3000,Owner's Equity,equity,credit
+4000,Sales Revenue,revenue,credit
+5000,Office Expense,expense,debit
+5100,IT Expense,expense,debit
+5200,Consulting Expense,expense,debit
+6200,Office Expense,expense,debit
+6400,Logistics Expense,expense,debit
+6500,Consulting Expense,expense,debit
+7200,Security Expense,expense,debit
+9999,Suspense Account,suspense,unknown

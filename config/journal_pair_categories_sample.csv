@@ -1,0 +1,14 @@
+pattern_key,debit_account_type,credit_account_type,business_category,risk_level,explanation
+,expense,liability,accrual_or_supplier_invoice,low,Expense recognised against payable or accrued liability.
+,liability,asset,cash_payment_or_ap_settlement,low,Liability settled against cash or bank.
+,asset,revenue,revenue_receipt_or_revenue_recognition,medium,Asset increase paired with revenue recognition.
+,asset,liability,capex_purchase_or_asset_recognition,medium,Asset recognised against payable or liability.
+,expense,asset,cash_payment,low,Expense paid directly from cash or bank account.
+,suspense,asset,suspense_movement,high,Suspense account movement involving asset or cash requires review.
+,expense,suspense,suspense_expense,high,Expense posted against suspense account requires review.
+,asset,suspense,suspense_asset_movement,high,Asset movement posted against suspense account requires review.
+DR:6200|CR:2000,,,standard_ap_invoice,low,Standard AP invoice: office expense against accounts payable.
+DR:6400|CR:2000,,,standard_ap_invoice,low,Standard AP invoice: logistics expense against accounts payable.
+DR:6500|CR:2000,,,standard_ap_invoice,low,Standard AP invoice: consulting expense against accounts payable.
+DR:7200|CR:2000,,,standard_ap_invoice,low,Standard AP invoice: security expense against accounts payable.
+"DR:5000,5100|CR:2200,2300",,,payroll_journal,medium,Recurring payroll allocation journal with multiple debit and credit lines.

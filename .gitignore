@@ -1,0 +1,84 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Secrets & environment ─────────────────────────────────────────────────────
+.env
+.env.*
+secrets/
+*.pem
+*.key
+
+# ── CLIENT DATA — NEVER COMMIT ────────────────────────────────────────────────
+# All client GL exports and supplementary files are sensitive.
+# Keep only the synthetic samples for testing.
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xlsm
+data/raw/*.xls
+data/processed/
+!data/raw/gl_sample.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ── SUBSTANCE CHECK DATA — from client procurement / vendor systems ──────────
+data/raw/po_register*
+data/raw/grn_log*
+data/raw/approved_vendors*
+data/raw/budget_tracker*
+
+# ── CLIENT CONFIG — keep samples, ignore real engagement configs ─────────────
+# sample_config.json / test_config.json are safe templates.
+# client_*.json hold client-specific column mappings and thresholds.
+config/client_*.json
+!config/sample_config.json
+!config/test_config.json
+
+# ── CLIENT CHART OF ACCOUNTS & PAIR DICTIONARIES — sensitive ─────────────────
+# Sample COA and journal-pair files are safe to commit.
+# Client-specific versions contain the full chart of accounts → ignore.
+config/coa_client_*.csv
+config/coa_client_*.xlsx
+config/chart_of_accounts_client_*.csv
+config/journal_pair_client_*.csv
+!config/chart_of_accounts_sample.csv
+!config/journal_pair_categories_sample.csv
+
+# ── OUTPUTS — never commit generated reports ─────────────────────────────────
+outputs/*.xlsx
+outputs/*.csv
+outputs/*.json
+outputs/*.pdf
+!outputs/.gitkeep
+
+# ── MODEL ARTEFACTS ───────────────────────────────────────────────────────────
+# Fitted model objects can be large and may carry training-data fingerprints.
+/models/
+*.pkl
+*.joblib
+*.h5
